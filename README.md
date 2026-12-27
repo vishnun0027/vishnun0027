@@ -1,88 +1,65 @@
-# Vishnu N (vishnun0027)
-
 <div align="center">
-  <img src="./github_profile_banner.png" height="200" width="100%" style="object-fit: cover; border-radius: 10px;" alt="Vishnu N Profile Banner">
-  
-  <br/>
+  <img src="./github_profile_banner.png" width="100%" alt="Vishnu N — AI/ML Engineer" />
 
-  <h1>Hi there, I'm Vishnu N 👋</h1>
-  
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=9C27B0&center=true&vCenter=true&width=500&lines=AI+%2F+ML+Engineer;RAG+Specialist;LLM+%26+Generative+AI+Developer;Threat+Detection+Specialist" alt="Typing SVG" />
+  <h1>Hi, I'm Vishnu 👋</h1>
 
-  <p align="center">
-    <strong>AI/ML Engineer specializing in end-to-end intelligent systems</strong><br/>
-    Bengaluru, India 📍
-  </p>
+  <p><strong>AI/ML Engineer building LLM, RAG and anomaly-detection systems that run in production.</strong><br/>
+  Software Engineer at <a href="https://sequretek.com/">Sequretek</a> · Bengaluru, India</p>
 
-  <p align="center">
-    <a href="https://linkedin.com/in/vishnu0027"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-    <a href="mailto:nvishnu954@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-    <a href="https://github.com/vishnun0027"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  </p>
+  <a href="https://linkedin.com/in/vishnu0027"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:nvishnu954@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://huggingface.co/vishnun0027"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
 </div>
 
 ---
 
-### 🚀 About Me
+### 🚀 About me
 
-I am an **AI/ML Engineer** with deep expertise in constructing and deploying production-ready intelligent systems. From **RAG pipelines** and **Large Language Models (LLMs)** to **Computer Vision** and **Cybersecurity Threat Detection**, I bridge the gap between advanced research and scalable engineering.
+I build AI systems end to end, from the model through to the pipeline, API and deployment. At work that means AI for security operations; on my own time it means self-hosted tools that do something useful every day.
 
-- 🔭 **Current Focus**: Engineering RAG-powered intelligence systems at **Sequretek**.
-- 🧠 **Specialties**: Generative AI, Agentic Workflows (LangGraph/CrewAI), Transformers, and Anomaly Detection.
-- ⚡ **Philosophy**: Designing AI architectures that don't just "work," but drive real business automation and decision-making at scale.
+- 🔭 **Now:** RAG-powered investigation and LLM threat hunting at Sequretek
+- 🧠 **Focus:** agentic workflows (LangGraph, CrewAI), RAG, anomaly detection, transformers
+- ⚙️ **How I build:** Dockerised, CI/CD-tested, and small enough to run on one server
 
 ---
 
-### 🛠️ Technical Arsenal
+### 🛠️ Featured projects
 
-| Category | Skills & Tools |
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| **[SignalZero](https://github.com/vishnun0027/SignalZero)** | Watches new arXiv papers for early signals (cross-field citations, vocabulary drift, convergent research, HackerNews traction) and sends LLM-written briefs to Slack/Discord | Python · Postgres + pgvector · Semantic Scholar · LLMs · Docker |
+| **[TechPulse](https://github.com/vishnun0027/TechPulse)** | Self-hosted tech-news pipeline: dedupes RSS feeds, ranks stories against your interests with embeddings + an LLM, and learns from 👍/👎 feedback | Python · Postgres + pgvector · LLMs · Docker · GitHub Actions |
+| **[PulseAI](https://github.com/vishnun0027/pulseai)** | Real-time anomaly detection for machine telemetry, with SHAP explanations, drift detection and a feedback loop | Rust · Go · Python · IsolationForest · TimescaleDB · Grafana |
+| **[PraxisIQ](https://github.com/vishnun0027/PraxisIQ)** | AI journaling assistant that detects emotions and cognitive distortions and suggests CBT-style reframes, with semantic search over past entries | Python · LLMs · Vector search |
+| **[Indian Market Data Platform](https://github.com/vishnun0027/indian-market-data-platform)** | Incremental OHLCV ingestion for NSE/BSE equities, indices, ETFs, commodities and forex, published as an [open dataset](https://huggingface.co/datasets/vishnun0027/indian-market-historical-ohlcv) | Python · Parquet · DuckDB · Hugging Face · Docker |
+| **[Orbilo](https://github.com/vishnun0027/Orbilo)** | Multi-agent "second brain" for managing and querying personal projects | CrewAI · Groq · Mem0 · Supabase · Chainlit · FastAPI |
+
+<sub>Earlier work: [RAG](https://github.com/vishnun0027/RAG) · [Document ChatBot](https://github.com/vishnun0027/Document-ChatBot) · [LLM Function Calling](https://github.com/vishnun0027/LLM-Function-Calling) · [Fine-tuning Llama 2](https://github.com/vishnun0027/Fine-tune_llama2) · [Crop disease classification](https://github.com/vishnun0027/crop_disease_classification) · [Virtual try-on glasses](https://github.com/vishnun0027/virtual-try-on-glasses)</sub>
+
+---
+
+### 💼 Experience
+
+**Software Engineer · [Sequretek](https://sequretek.com/)** — *Dec 2024 – present · Bengaluru*
+- **RAG search engine:** scalable RAG investigation layer with LangGraph and vector databases that automates security investigations
+- **Threat detection:** DGA and anomaly-detection models for real-time behavioural threat analysis
+- **LLM threat hunting:** led a proof of concept for natural-language queries over security telemetry for SOC analysts
+
+**Junior Machine Learning Engineer · GBS Plus** — *Jan 2023 – Apr 2024 · Trivandrum*
+- Deep-learning models for facial landmark detection and emotion recognition
+- Multimodal LLM-based OCR system for document data extraction
+
+---
+
+### 🧰 Toolbox
+
+| | |
 | :--- | :--- |
-| **Generative AI** | `LLMs` `RAG` `Agentic AI` `LangChain` `LangGraph` `CrewAI` `Vector DBs (Qdrant, ChromaDB)` `Prompt Engineering` |
-| **Machine Learning** | `NLP` `Transformers` `Fine-tuning (PEFT/LoRA)` `PyTorch` `TensorFlow` `Scikit-learn` `Anomaly Detection` |
-| **Deep Learning** | `Neural Networks` `CNN` `RNN` `LSTM` `OCR` `Computer Vision (OpenCV)` |
-| **Infrastructure** | `Docker` `CI/CD (GitHub Actions)` `Linux` `FastAPI` `UV` |
-| **Databases** | `PostgreSQL` `MongoDB` `Neo4j` `Redis` |
-
----
-
-### 💼 Professional Journey
-
-#### **Software Engineer** | [Sequretek](https://sequretek.com/)
-*Dec 2024 – Present | Bengaluru, India*
-
-> Building enterprise-grade security platforms powered by AI.
-
-*   **RAG Search Engine**: Engineered a scalable RAG-based investigation layer using LangGraph and Vector DBs to automate security investigations.
-*   **Threat Detection**: Developed DGA and anomaly detection models for real-time behavioral threat analysis.
-*   **LLM Threat Hunting**: Led POC for natural language querying over security telemetry to empower SOC analysts.
-
-#### **Junior Machine Learning Engineer** | GBS Plus
-*Jan 2023 – Apr 2024 | Trivandrum, India*
-
-*   **Facial Analysis**: Built deep learning models for landmark detection and emotion recognition.
-*   **Document OCR**: Developed a multimodal LLM-based OCR system for intelligent data extraction.
-
----
-
-### 📊 GitHub Powerups
+| **GenAI** | LLMs · RAG · LangChain · LangGraph · CrewAI · Qdrant · ChromaDB · pgvector |
+| **ML / DL** | PyTorch · TensorFlow · Transformers · PEFT/LoRA · scikit-learn · OpenCV · anomaly detection |
+| **Backend & infra** | Python · FastAPI · Go · Rust · Docker · GitHub Actions · Linux · uv |
+| **Data** | PostgreSQL · TimescaleDB · MongoDB · Neo4j · Redis · DuckDB · Parquet |
 
 <div align="center">
-  <table border="0">
-    <tr>
-      <td width="50%" align="center">
-        <img src="https://github-readme-stats-one.vercel.app/api?username=vishnun0027&show_icons=true&theme=dracula&count_private=true&layout=compact" width="100%" alt="Vishnu's Stats" />
-      </td>
-      <td width="50%" align="center">
-        <img src="https://github-readme-stats-one.vercel.app/api/top-langs?username=vishnun0027&layout=compact&theme=dracula&hide=makefile" width="300px" alt="Top Languages" />
-      </td>
-    </tr>
-  </table>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vishnun0027&theme=dracula" width="100%" alt="GitHub Streak" />
-</div>
-
----
-
-<div align="center">
-  <p><i>"Turning data into intelligence, one model at a time."</i></p>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=9C27B0&height=100&section=footer" width="100%"/>
+  <sub>Turning data into intelligence, one model at a time.</sub>
 </div>
